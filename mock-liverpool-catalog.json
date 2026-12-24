@@ -1,0 +1,555 @@
+{
+  "catalogo": {
+    "nombre": "Catálogo general Liverpool MX",
+    "moneda": "MXN",
+    "generadoEn": "2026-12-23T08:00:00-06:00",
+    "total": 18,
+    "productos": [
+      {
+        "id": 1001,
+        "sku": "LIV-CEL-1001",
+        "nombre": "Apple iPhone 15 128 GB",
+        "marca": "Apple",
+        "categoria": "Celulares y Smartphones",
+        "precioOriginal": 24999.0,
+        "precioDescuento": 18999.0,
+        "disponible": true,
+        "stock": 14,
+        "tallas": ["Único"],
+        "especificaciones": {
+          "pantalla": "6.1 pulgadas Super Retina XDR",
+          "almacenamientoGB": 128,
+          "ramGB": 6,
+          "bateriaMah": 3349,
+          "camaraPrincipalMP": 48,
+          "color": "Negro",
+          "pesoG": 171,
+          "sistemaOperativo": "iOS 17"
+        },
+        "reviews": [
+          {
+            "usuario": "María G.",
+            "puntaje": 5,
+            "comentario": "Excelente teléfono, la batería rinde todo el día."
+          },
+          {
+            "usuario": "Luis R.",
+            "puntaje": 4,
+            "comentario": "Muy buen equipo, llegó antes de lo esperado."
+          }
+        ]
+      },
+      {
+        "id": 1002,
+        "sku": "LIV-CEL-1002",
+        "nombre": "Apple iPhone 14 128 GB",
+        "marca": "Apple",
+        "categoria": "Celulares y Smartphones",
+        "precioOriginal": 19999.0,
+        "precioDescuento": 14999.0,
+        "disponible": true,
+        "stock": 9,
+        "tallas": ["Único"],
+        "especificaciones": {
+          "pantalla": "6.1 pulgadas Super Retina XDR",
+          "almacenamientoGB": 128,
+          "ramGB": 6,
+          "bateriaMah": 3279,
+          "camaraPrincipalMP": 12,
+          "color": "Luz Estelar",
+          "pesoG": 174,
+          "sistemaOperativo": "iOS 16"
+        },
+        "reviews": [
+          {
+            "usuario": "Carlos M.",
+            "puntaje": 5,
+            "comentario": "Sigue siendo un gran equipo, muy fluido."
+          }
+        ]
+      },
+      {
+        "id": 1003,
+        "sku": "LIV-CEL-1003",
+        "nombre": "Samsung Galaxy S24 256 GB",
+        "marca": "Samsung",
+        "categoria": "Celulares y Smartphones",
+        "precioOriginal": 27999.0,
+        "precioDescuento": 21999.0,
+        "disponible": true,
+        "stock": 21,
+        "tallas": ["Único"],
+        "especificaciones": {
+          "pantalla": "6.2 pulgadas Dynamic AMOLED 2X",
+          "almacenamientoGB": 256,
+          "ramGB": 8,
+          "bateriaMah": 4000,
+          "camaraPrincipalMP": 50,
+          "color": "Gris Onyx",
+          "pesoG": 167,
+          "sistemaOperativo": "Android 14"
+        },
+        "reviews": [
+          {
+            "usuario": "Ana P.",
+            "puntaje": 5,
+            "comentario": "La cámara es impresionante y la IA es muy útil."
+          },
+          {
+            "usuario": "Jorge T.",
+            "puntaje": 4,
+            "comentario": "Buen rendimiento, aunque caro sin descuento."
+          }
+        ]
+      },
+      {
+        "id": 1004,
+        "sku": "LIV-CEL-1004",
+        "nombre": "Motorola Moto G84 256 GB",
+        "marca": "Motorola",
+        "categoria": "Celulares y Smartphones",
+        "precioOriginal": 8999.0,
+        "precioDescuento": 6999.0,
+        "disponible": true,
+        "stock": 33,
+        "tallas": ["Único"],
+        "especificaciones": {
+          "pantalla": "6.5 pulgadas pOLED",
+          "almacenamientoGB": 256,
+          "ramGB": 12,
+          "bateriaMah": 5000,
+          "camaraPrincipalMP": 50,
+          "color": "Midnight Blue",
+          "pesoG": 162,
+          "sistemaOperativo": "Android 14"
+        },
+        "reviews": [
+          {
+            "usuario": "Elena V.",
+            "puntaje": 4,
+            "comentario": "Gran relación calidad-precio, batería duradera."
+          }
+        ]
+      },
+      {
+        "id": 1005,
+        "sku": "LIV-LAP-1005",
+        "nombre": "Lenovo IdeaPad 3 15.6\" Ryzen 5 8 GB/512 GB",
+        "marca": "Lenovo",
+        "categoria": "Laptops y Computadoras",
+        "precioOriginal": 17999.0,
+        "precioDescuento": 13999.0,
+        "disponible": true,
+        "stock": 12,
+        "tallas": ["Único"],
+        "especificaciones": {
+          "pantalla": "15.6 pulgadas Full HD",
+          "procesador": "AMD Ryzen 5 7520U",
+          "almacenamientoGB": 512,
+          "ramGB": 8,
+          "grafica": "AMD Radeon 610M",
+          "color": "Cloud Grey",
+          "pesoG": 1610,
+          "sistemaOperativo": "Windows 11"
+        },
+        "reviews": [
+          {
+            "usuario": "Roberto C.",
+            "puntaje": 4,
+            "comentario": "Perfecta para la oficina y tareas del día a día."
+          },
+          {
+            "usuario": "Diana S.",
+            "puntaje": 5,
+            "comentario": "Rápida, ligera y con buen precio en oferta."
+          }
+        ]
+      },
+      {
+        "id": 1006,
+        "sku": "LIV-LAP-1006",
+        "nombre": "HP Pavilion 15 Intel Core i5 16 GB/512 GB",
+        "marca": "HP",
+        "categoria": "Laptops y Computadoras",
+        "precioOriginal": 21999.0,
+        "precioDescuento": 17499.0,
+        "disponible": true,
+        "stock": 7,
+        "tallas": ["Único"],
+        "especificaciones": {
+          "pantalla": "15.6 pulgadas Full HD IPS",
+          "procesador": "Intel Core i5-1335U",
+          "almacenamientoGB": 512,
+          "ramGB": 16,
+          "grafica": "Intel Iris Xe",
+          "color": "Natural Silver",
+          "pesoG": 1750,
+          "sistemaOperativo": "Windows 11"
+        },
+        "reviews": [
+          {
+            "usuario": "Miguel A.",
+            "puntaje": 5,
+            "comentario": "Excelente para multitarea y videoconferencias."
+          }
+        ]
+      },
+      {
+        "id": 1007,
+        "sku": "LIV-LAP-1007",
+        "nombre": "Apple MacBook Air 13\" Chip M2 8 GB/256 GB",
+        "marca": "Apple",
+        "categoria": "Laptops y Computadoras",
+        "precioOriginal": 32999.0,
+        "precioDescuento": 27999.0,
+        "disponible": true,
+        "stock": 5,
+        "tallas": ["Único"],
+        "especificaciones": {
+          "pantalla": "13.6 pulgadas Liquid Retina",
+          "procesador": "Apple M2",
+          "almacenamientoGB": 256,
+          "ramGB": 8,
+          "grafica": "Apple GPU de 8 núcleos",
+          "color": "Medianoche",
+          "pesoG": 1240,
+          "sistemaOperativo": "macOS"
+        },
+        "reviews": [
+          {
+            "usuario": "Paulina R.",
+            "puntaje": 5,
+            "comentario": "Silenciosa, ligera y con batería para todo el día."
+          },
+          {
+            "usuario": "Andrés L.",
+            "puntaje": 5,
+            "comentario": "La mejor laptop que he tenido para diseño."
+          }
+        ]
+      },
+      {
+        "id": 1008,
+        "sku": "LIV-TV-1008",
+        "nombre": "LG Smart TV UHD 50\" 50UT8000",
+        "marca": "LG",
+        "categoria": "Televisores",
+        "precioOriginal": 12999.0,
+        "precioDescuento": 9999.0,
+        "disponible": true,
+        "stock": 11,
+        "tallas": ["Único"],
+        "especificaciones": {
+          "pantalla": "50 pulgadas UHD 4K",
+          "resolucion": "3840 x 2160",
+          "panel": "LED",
+          "sistemaOperativo": "webOS",
+          "hdmi": 3,
+          "pesoG": 9800,
+          "color": "Negro"
+        },
+        "reviews": [
+          {
+            "usuario": "Fernando H.",
+            "puntaje": 4,
+            "comentario": "Buena imagen y webOS muy fácil de usar."
+          }
+        ]
+      },
+      {
+        "id": 1009,
+        "sku": "LIV-TV-1009",
+        "nombre": "Samsung Crystal UHD 43\" CU7000",
+        "marca": "Samsung",
+        "categoria": "Televisores",
+        "precioOriginal": 10999.0,
+        "precioDescuento": 8499.0,
+        "disponible": true,
+        "stock": 16,
+        "tallas": ["Único"],
+        "especificaciones": {
+          "pantalla": "43 pulgadas Crystal UHD 4K",
+          "resolucion": "3840 x 2160",
+          "panel": "LED",
+          "sistemaOperativo": "Tizen",
+          "hdmi": 3,
+          "pesoG": 8600,
+          "color": "Negro"
+        },
+        "reviews": [
+          {
+            "usuario": "Sofía B.",
+            "puntaje": 5,
+            "comentario": "Calidad de imagen increíble por el precio."
+          },
+          {
+            "usuario": "Ricardo O.",
+            "puntaje": 4,
+            "comentario": "Fácil de instalar y el sonido es aceptable."
+          }
+        ]
+      },
+      {
+        "id": 1010,
+        "sku": "LIV-AUD-1010",
+        "nombre": "Sony Audífonos Inalámbricos WH-1000XM5",
+        "marca": "Sony",
+        "categoria": "Audio",
+        "precioOriginal": 8999.0,
+        "precioDescuento": 6999.0,
+        "disponible": true,
+        "stock": 18,
+        "tallas": ["Único"],
+        "especificaciones": {
+          "tipo": "Over-ear inalámbrico",
+          "cancelacionRuido": "Sí, activa",
+          "bateriaHoras": 30,
+          "bluetooth": "5.2",
+          "pesoG": 250,
+          "color": "Negro"
+        },
+        "reviews": [
+          {
+            "usuario": "Valeria N.",
+            "puntaje": 5,
+            "comentario": "La cancelación de ruido es de otro nivel."
+          }
+        ]
+      },
+      {
+        "id": 1011,
+        "sku": "LIV-AUD-1011",
+        "nombre": "JBL Parlante Bluetooth Flip 6",
+        "marca": "JBL",
+        "categoria": "Audio",
+        "precioOriginal": 3499.0,
+        "precioDescuento": 2799.0,
+        "disponible": true,
+        "stock": 27,
+        "tallas": ["Único"],
+        "especificaciones": {
+          "tipo": "Parlante portátil",
+          "potenciaW": 30,
+          "bateriaHoras": 12,
+          "bluetooth": "5.1",
+          "resistenciaAgua": "IP67",
+          "pesoG": 550,
+          "color": "Rojo"
+        },
+        "reviews": [
+          {
+            "usuario": "Diego F.",
+            "puntaje": 5,
+            "comentario": "Sonido potente y resistente al agua."
+          },
+          {
+            "usuario": "Camila J.",
+            "puntaje": 4,
+            "comentario": "Perfecta para la playa, carga rápido."
+          }
+        ]
+      },
+      {
+        "id": 1012,
+        "sku": "LIV-ELE-1012",
+        "nombre": "Whirlpool Lavadora Carga Frontal 19 kg",
+        "marca": "Whirlpool",
+        "categoria": "Electrodomésticos",
+        "precioOriginal": 15999.0,
+        "precioDescuento": 12999.0,
+        "disponible": true,
+        "stock": 6,
+        "tallas": ["Único"],
+        "especificaciones": {
+          "capacidadKg": 19,
+          "tipo": "Carga frontal",
+          "velocidadCentrifugado": 1200,
+          "programas": 12,
+          "color": "Plata",
+          "pesoKg": 74
+        },
+        "reviews": [
+          {
+            "usuario": "Isabel T.",
+            "puntaje": 5,
+            "comentario": "Lava muy bien y es silenciosa."
+          }
+        ]
+      },
+      {
+        "id": 1013,
+        "sku": "LIV-ELE-1013",
+        "nombre": "Mabe Refrigeradora No Frost 430 L",
+        "marca": "Mabe",
+        "categoria": "Electrodomésticos",
+        "precioOriginal": 18999.0,
+        "precioDescuento": 15499.0,
+        "disponible": true,
+        "stock": 4,
+        "tallas": ["Único"],
+        "especificaciones": {
+          "capacidadL": 430,
+          "tipo": "No Frost",
+          "clasesEnergeticas": "A",
+          "dispensadorAgua": true,
+          "color": "Acero Inoxidable",
+          "pesoKg": 78
+        },
+        "reviews": [
+          {
+            "usuario": "Héctor M.",
+            "puntaje": 4,
+            "comentario": "Espaciosa y buena calidad, llegó en perfecto estado."
+          },
+          {
+            "usuario": "Lucía P.",
+            "puntaje": 5,
+            "comentario": "Mantenimiento de frío excelente."
+          }
+        ]
+      },
+      {
+        "id": 1014,
+        "sku": "LIV-ELE-1014",
+        "nombre": "Oster Licuadora Osterize 1.4 L 700 W",
+        "marca": "Oster",
+        "categoria": "Electrodomésticos",
+        "precioOriginal": 1799.0,
+        "precioDescuento": 1299.0,
+        "disponible": true,
+        "stock": 41,
+        "tallas": ["Único"],
+        "especificaciones": {
+          "capacidadL": 1.4,
+          "potenciaW": 700,
+          "velocidades": 4,
+          "materialVaso": "Plástico Tritan",
+          "color": "Blanco",
+          "pesoG": 3100
+        },
+        "reviews": [
+          {
+            "usuario": "Norma R.",
+            "puntaje": 5,
+            "comentario": "Potente y fácil de limpiar."
+          }
+        ]
+      },
+      {
+        "id": 1015,
+        "sku": "LIV-DEP-1015",
+        "nombre": "Nike Tenis Air Zoom Pegasus 41",
+        "marca": "Nike",
+        "categoria": "Deportes",
+        "precioOriginal": 3299.0,
+        "precioDescuento": 2799.0,
+        "disponible": true,
+        "stock": 23,
+        "tallas": ["24", "25", "26", "27", "28", "29", "30"],
+        "especificaciones": {
+          "tipo": "Tenis de running",
+          "material": "Malla sintética",
+          "amortiguacion": "Air Zoom",
+          "suela": "Caucho",
+          "color": "Negro/Blanco",
+          "pesoG": 285
+        },
+        "reviews": [
+          {
+            "usuario": "Alejandro G.",
+            "puntaje": 5,
+            "comentario": "Súper cómodos para correr, talla exacta."
+          },
+          {
+            "usuario": "Mariana L.",
+            "puntaje": 4,
+            "comentario": "Buen soporte, aunque esperaba más colores."
+          }
+        ]
+      },
+      {
+        "id": 1016,
+        "sku": "LIV-ROP-1016",
+        "nombre": "Adidas Sudadera Training Essentials",
+        "marca": "Adidas",
+        "categoria": "Ropa y Moda",
+        "precioOriginal": 1499.0,
+        "precioDescuento": 999.0,
+        "disponible": true,
+        "stock": 35,
+        "tallas": ["S", "M", "L", "XL"],
+        "especificaciones": {
+          "material": "80% algodón, 20% poliéster",
+          "corte": "Regular",
+          "cuello": "Hoodie",
+          "color": "Gris jaspeado",
+          "pesoG": 480
+        },
+        "reviews": [
+          {
+            "usuario": "Brenda C.",
+            "puntaje": 5,
+            "comentario": "Suave y abrigadora, talla correcta."
+          }
+        ]
+      },
+      {
+        "id": 1017,
+        "sku": "LIV-BEL-1017",
+        "nombre": "Maybelline Paleta de Maquillaje The Nudes",
+        "marca": "Maybelline",
+        "categoria": "Belleza y Cuidado Personal",
+        "precioOriginal": 899.0,
+        "precioDescuento": 649.0,
+        "disponible": true,
+        "stock": 48,
+        "tallas": ["Único"],
+        "especificaciones": {
+          "tonos": 12,
+          "acabado": "Mate y satinado",
+          "duracionHoras": 16,
+          "tipo": "Sombra de ojos",
+          "pesoG": 95
+        },
+        "reviews": [
+          {
+            "usuario": "Karla S.",
+            "puntaje": 5,
+            "comentario": "Colores hermosos y muy pigmentados."
+          },
+          {
+            "usuario": "Patricia D.",
+            "puntaje": 4,
+            "comentario": "Buena duración para el precio."
+          }
+        ]
+      },
+      {
+        "id": 1018,
+        "sku": "LIV-JUG-1018",
+        "nombre": "LEGO City Estación de Bomberos 60414",
+        "marca": "LEGO",
+        "categoria": "Juguetes",
+        "precioOriginal": 1599.0,
+        "precioDescuento": 1279.0,
+        "disponible": false,
+        "stock": 0,
+        "tallas": ["Único"],
+        "especificaciones": {
+          "piezas": 668,
+          "edadMinima": 7,
+          "edadMaxima": 12,
+          "material": "Plástico ABS",
+          "pesoG": 1100
+        },
+        "reviews": [
+          {
+            "usuario": "Emilio R.",
+            "puntaje": 5,
+            "comentario": "A los niños les encantó, instrucciones claras."
+          }
+        ]
+      }
+    ]
+  }
+}
