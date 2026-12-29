@@ -26,6 +26,13 @@
             <artifactId>alumnium</artifactId>
             <version>0.24.0</version>
         </dependency>
+        <dependency>
+            <groupId>ai.alumnium</groupId>
+            <artifactId>alumnium-cli-darwin-x64</artifactId>
+            <version>0.24.0</version>
+            <scope>test</scope>
+        </dependency>
+
         <!-- Spring Boot -->
         <dependency>
             <groupId>org.springframework.boot</groupId>

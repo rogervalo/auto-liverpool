@@ -53,7 +53,7 @@ public class UiHooks {
         }
     }
 
-    @After(value = "not @api")
+    @After(value = "not @api and not @alumnium")
     public void closeWebDriver(Scenario scenario) {
         if (driver == null) {
             return;

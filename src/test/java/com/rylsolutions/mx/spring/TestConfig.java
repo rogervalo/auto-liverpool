@@ -1,5 +1,6 @@
 package com.rylsolutions.mx.spring;
 
+import ai.alumnium.Alumni;
 import com.github.tomakehurst.wiremock.WireMockServer;
 import com.github.tomakehurst.wiremock.core.WireMockConfiguration;
 import com.rylsolutions.mx.listeners.CustomWebDriverListener;
@@ -19,6 +20,7 @@ import java.time.Duration;
 @ComponentScan(basePackages = {"com.rylsolutions.mx.pages", "com.rylsolutions.mx.actions"})
 public class TestConfig {
 
+    //  mvn test -Dheadless=false -Dcucumber.filter.tags="@alumnium"
     @Bean
     @ScenarioScope(proxyMode = ScopedProxyMode.NO)
     public WebDriver webDriver() {
@@ -36,6 +38,12 @@ public class TestConfig {
         WebDriver driver = new ChromeDriver(options);
         driver.manage().timeouts().pageLoadTimeout(Duration.ofSeconds(60));
         return new EventFiringDecorator<>(new CustomWebDriverListener()).decorate(driver);
+    }
+
+    @Bean
+    @ScenarioScope(proxyMode = ScopedProxyMode.NO)
+    public Alumni alumni(WebDriver driver) {
+        return new Alumni(driver);
     }
 
     @Bean
