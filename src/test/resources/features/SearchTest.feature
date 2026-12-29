@@ -1,3 +1,4 @@
+@ui
 Feature: Product search on Liverpool
 
   Background:

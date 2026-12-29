@@ -20,6 +20,12 @@
     </properties>
 
     <dependencies>
+        <!-- Alumnium para Java -->
+        <dependency>
+            <groupId>ai.alumnium</groupId>
+            <artifactId>alumnium</artifactId>
+            <version>0.24.0</version>
+        </dependency>
         <!-- Spring Boot -->
         <dependency>
             <groupId>org.springframework.boot</groupId>
